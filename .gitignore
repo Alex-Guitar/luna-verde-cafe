@@ -1,0 +1,8 @@
+# Kit files (no necesarios en produccion)
+INSTRUCCIONES.md
+CLAUDE.md
+.claude/
+.DS_Store
+temp_*.css
+temp_*.js
+temp_*.ps1
